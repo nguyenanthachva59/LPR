@@ -1,0 +1,698 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_vao_ra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_vao_ra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\transactionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\transactionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\vehiclecache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\vehiclecache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_vao_ra.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_vao_ra.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_vao_ra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_vao_ra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\feeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\feeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\quan_ly_vao_ra_bai_xe\\forms\\cau_hinh_bieu_phi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\cau_hinh_bieu_phi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_ve_thang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_ve_thang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_ve_thang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_ve_thang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_ve_thang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_ve_thang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\nhat_ky_he_thong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\nhat_ky_he_thong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\nhat_ky_he_thong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\nhat_ky_he_thong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\quan_ly_vao_ra_bai_xe\\forms\\nhat_ky_he_thong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\nhat_ky_he_thong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\thong_ke_bao_cao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\thong_ke_bao_cao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\thong_ke_bao_cao.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\thong_ke_bao_cao.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\quan_ly_vao_ra_bai_xe\\forms\\thong_ke_bao_cao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\thong_ke_bao_cao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\cau_hinh_bieu_phi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\cau_hinh_bieu_phi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\timeslotfeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\timeslotfeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\revenueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\revenueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_cong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_cong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_cong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_cong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\cau_hinh_cong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\cau_hinh_cong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\dang_nhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\dang_nhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\quan_ly_vao_ra_bai_xe\\forms\\dang_nhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\dang_nhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\monthlyticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\monthlyticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\monthlyticketrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\monthlyticketrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\monthlyticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\monthlyticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\eventlogrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\eventlogrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\models\\logs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\models\\logs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\models\\statisticsreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\models\\statisticsreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_xe_trong_bai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_xe_trong_bai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_doanh_thu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_doanh_thu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_tai_khoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_tai_khoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_tai_khoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_tai_khoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\service\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\service\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|e:\\project1\\quan_ly_vao_ra_bai_xe\\quan_ly_vao_ra_bai_xe\\forms\\quan_ly_tai_khoan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\quan_ly_tai_khoan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\quan_ly_vao_ra_bai_xe\\forms\\cau_hinh_cong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20503101-FA6E-4BC5-8D38-DF590FAE0FD3}|Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe.csproj|solutionrelative:quan_ly_vao_ra_bai_xe\\forms\\cau_hinh_cong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 34,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Quan_Ly_Tai_Khoan.Designer.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.Designer.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.Designer.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.Designer.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.Designer.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAkwLcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:07:10.476Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\UserRepository.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\UserRepository.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\UserRepository.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAkwIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T08:37:17.935Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Quan_Ly_Tai_Khoan.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAYwNAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:10:45.217Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Quan_Ly_Tai_Khoan.cs [Design]",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.cs [Design]",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Tai_Khoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:11:09.895Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VehicleCache.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\VehicleCache.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\VehicleCache.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\VehicleCache.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\VehicleCache.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAcwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T02:26:23.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Quan_Ly_Ve_Thang.Designer.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.Designer.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.Designer.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.Designer.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.Designer.cs",
+              "ViewState": "AgIAAEUBAAAAAAAAAAAIwGQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T02:56:15.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Quan_Ly_Vao_Ra.Designer.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.Designer.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.Designer.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.Designer.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.Designer.cs",
+              "ViewState": "AgIAAKgBAAAAAAAAAAAkwK4BAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T02:56:04.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Nhat_Ky_He_Thong.Designer.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.Designer.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.Designer.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.Designer.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.Designer.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T02:21:54.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Quan_Ly_Cong.cs [Design]",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Cong.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Cong.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Cong.cs [Design]",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Cong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T03:57:00.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MonthlyTicketService.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicketService.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicketService.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicketService.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicketService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T02:58:18.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MonthlyTicketRepo.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicketRepo.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicketRepo.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicketRepo.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicketRepo.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T02:45:59.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MonthlyTicket.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicket.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicket.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicket.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\MonthlyTicket.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T02:45:33.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TimeSlotFeeService.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TimeSlotFeeService.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TimeSlotFeeService.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TimeSlotFeeService.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TimeSlotFeeService.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAA6wIoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T02:22:52.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FeeService.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\FeeService.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\FeeService.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\FeeService.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\FeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T02:08:06.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Quan_Ly_Cong.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Cong.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Cong.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Cong.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Cong.cs",
+              "ViewState": "AgIAABYBAAAAAAAAAAAgwCYBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:36:04.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SqlHelper.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\SqlHelper.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\SqlHelper.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\SqlHelper.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\SqlHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:24:22.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Quan_Ly_Ve_Thang.cs [Design]",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.cs [Design]",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T03:32:23.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Quan_Ly_Ve_Thang.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Ve_Thang.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAgwMoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T02:52:56.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EventLogRepo.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\EventLogRepo.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\EventLogRepo.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\EventLogRepo.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\EventLogRepo.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T04:42:18.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Logs.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Models\\Logs.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Models\\Logs.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Models\\Logs.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Models\\Logs.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T04:39:54.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Cau_Hinh_Bieu_Phi.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Bieu_Phi.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Bieu_Phi.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Bieu_Phi.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Bieu_Phi.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAwwBMBAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T04:34:42.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cau_Hinh_Bieu_Phi.cs [Design]",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Bieu_Phi.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Bieu_Phi.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Bieu_Phi.cs [Design]",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Bieu_Phi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T04:34:37.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Quan_Ly_Xe_Trong_Bai.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Xe_Trong_Bai.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Xe_Trong_Bai.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Xe_Trong_Bai.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Xe_Trong_Bai.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAHMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:52:30.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Models\\Transaction.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Models\\Transaction.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:44:55.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TransactionService.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TransactionService.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TransactionService.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:36:14.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Quan_Ly_Doanh_Thu.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Doanh_Thu.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Doanh_Thu.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Doanh_Thu.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Doanh_Thu.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:41:56.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RevenueService.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\RevenueService.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\RevenueService.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\RevenueService.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\RevenueService.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAowKYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:03:31.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "StatisticsReport.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Models\\StatisticsReport.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Models\\StatisticsReport.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Models\\StatisticsReport.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Models\\StatisticsReport.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:02:03.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Thong_Ke_Bao_Cao.Designer.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.Designer.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.Designer.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.Designer.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.Designer.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAAwwFwBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:50:17.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Thong_Ke_Bao_Cao.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:50:11.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Thong_Ke_Bao_Cao.cs [Design]",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.cs [Design]",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Thong_Ke_Bao_Cao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T02:50:08.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Nhat_Ky_He_Thong.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAowGEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:53:29.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Nhat_Ky_He_Thong.cs [Design]",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.cs [Design]",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Nhat_Ky_He_Thong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:53:21.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Quan_Ly_Vao_Ra.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.cs",
+              "ViewState": "AgIAADkBAAAAAAAAAAASwEQBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:48:38.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Quan_Ly_Vao_Ra.cs [Design]",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.cs [Design]",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Quan_Ly_Vao_Ra.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:48:36.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Roles.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\Roles.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\Roles.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\Roles.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:36:52.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\PasswordHasher.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\PasswordHasher.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:32:08.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Cau_Hinh_Cong.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Cong.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Cong.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Cong.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Cong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:29:31.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransactionRepo.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TransactionRepo.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TransactionRepo.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TransactionRepo.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Service\\TransactionRepo.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAIwMoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:27:58.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Dang_Nhap.cs",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Dang_Nhap.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Dang_Nhap.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Dang_Nhap.cs",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Dang_Nhap.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAYwLMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:10:59.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Dang_Nhap.cs [Design]",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Dang_Nhap.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Dang_Nhap.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Dang_Nhap.cs [Design]",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Dang_Nhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T09:10:58.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Cau_Hinh_Cong.cs [Design]",
+              "DocumentMoniker": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Cong.cs",
+              "RelativeDocumentMoniker": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Cong.cs",
+              "ToolTip": "E:\\Project1\\Quan_Ly_Vao_Ra_Bai_Xe\\Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Cong.cs [Design]",
+              "RelativeToolTip": "Quan_Ly_Vao_Ra_Bai_Xe\\Forms\\Cau_Hinh_Cong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T03:07:59.986Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
